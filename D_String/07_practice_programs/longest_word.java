@@ -1,23 +1,15 @@
-public class longest_word {
-    public static void main(String args[]){
-        String str = "i am uday kumar , interesting";
-        int c= 0;
-        int lc = 0;
-        String  long_str="";
-        String long_word= "";
-        for(int i = 0;i<str.length();i++){
-            if(str.charAt(i) != ' '){
-                 c=c+1;
-                 long_str = long_str+str.charAt(i);
-            }     
-            else{
-                if(c>lc){
-                long_word = long_str;
-                long_str="";
-                c=0;
-                }
-            }  
+class longest_word {
+    public static void main(String[] args) {
+        String str = "The quick brown fox jumps over the lazy dog";
+        String[] words = str.split(" ");
+        String longestWord = "";
+
+        for (String word : words) {
+            if (word.length() > longestWord.length()) {
+                longestWord = word;
+            }
         }
-        System.out.println("Longest word = "+long_str);
+
+        System.out.println("The longest word is: " + longestWord);
     }
 }
