@@ -1,6 +1,6 @@
 public class upper_lower {
     public static void main(String args[]){
-        String str = "uday kumar";
+        String str = "UDAY kumar yadav";
         String upperStr = str.toUpperCase(); // Convert to uppercase
         String lowerStr = str.toLowerCase(); // Convert to lowercase
 
