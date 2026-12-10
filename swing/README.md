@@ -1,6 +1,6 @@
-\<h1 align="center">☕ Java Swing\</h1>
+<h1 align="center">☕ Java Swing</h1>
 
-\<p align="center">   \<b>GUI (Graphical User Interface) Programming in Java\</b> \</p>
+<p align="center">   <b>GUI (Graphical User Interface) Programming in Java</b> </p>
 
 ---
 
@@ -117,6 +117,6 @@ Important event-handling interfaces:
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Keep Learning | Keep Coding | Keep Growing ✨\</b>
-\</p>
+<p align="center">
+&#x20; <b>✨ Keep Learning | Keep Coding | Keep Growing ✨</b>
+</p>
