@@ -1,5 +1,3 @@
-package java.H_swing;
-
 import javax.swing.*;
 public class createFRame {
     public static void main(String[] args) {

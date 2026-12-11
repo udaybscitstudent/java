@@ -1,4 +1,3 @@
-package java.H_swing;
 public class setTitle {
     public static void main(String[] args) {
         javax.swing.JFrame frame = new javax.swing.JFrame();
