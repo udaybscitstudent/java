@@ -11,10 +11,10 @@ class palindrom{
             n=n/10;
         }
         if(num==rev){
-            System.out.println("Palindrome number");
+            System.out.println(num + " is Palindrome number");
         }
         else{
-            System.out.println("Not palindrome number");
+            System.out.println(num + " is Not palindrome number");
         }
     }
 }
