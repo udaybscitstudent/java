@@ -12,10 +12,10 @@ public class prime {
             }
         }
         if(prime==true){
-            System.out.println(n+" is prime number");
+            System.out.println("prime number");
         }
         else{
-            System.out.println(n+" is not prime number");
+            System.out.println(" not prime number");
         }
         obj.close();
     }
