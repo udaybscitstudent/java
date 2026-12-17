@@ -8,7 +8,7 @@ public class diamond {
             for(int k=1;k<=2*i-1;k++){
                 System.out.print("*");
             }
-            System.out.println();
+            System.out.println("");
         }
 
         // bottom sides
@@ -19,7 +19,7 @@ public class diamond {
             for(int k=1;k<=2*(n-i)+1;k++){
                 System.out.print("*");
             }
-            System.out.println();
+            System.out.println("");
         }
     }
 }
